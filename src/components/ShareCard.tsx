@@ -21,6 +21,10 @@ export const ShareCard = forwardRef<HTMLDivElement, ShareCardProps>(
     const language = i18n.resolvedLanguage ?? i18n.language
     const isEn = language.startsWith('en')
     const listJoiner = isEn ? ', ' : ' · '
+    // Localize the radar axis labels to match the rest of the card (see RadarComparison)
+    const chartData = isEn
+      ? radarData.map((d) => ({ ...d, dimension: d.dimensionEn }))
+      : radarData
     return (
       <div
         ref={ref}
@@ -59,7 +63,7 @@ export const ShareCard = forwardRef<HTMLDivElement, ShareCardProps>(
         {/* Radar */}
         <div style={{ width: '100%', height: 220, marginBottom: 16 }}>
           <ResponsiveContainer>
-            <RadarChart data={radarData} cx="50%" cy="50%" outerRadius="65%">
+            <RadarChart data={chartData} cx="50%" cy="50%" outerRadius="65%">
               <PolarGrid stroke="#1e2a3a" />
               <PolarAngleAxis dataKey="dimension" tick={{ fill: '#8896ab', fontSize: 9 }} />
               <PolarRadiusAxis domain={[0, 10]} tick={false} axisLine={false} />
