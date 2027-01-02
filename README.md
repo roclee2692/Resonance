@@ -148,4 +148,4 @@ Use the [New Question issue template](.github/ISSUE_TEMPLATE/new-question.md) to
 
 ## License
 
-MIT © 2025 contributor
+MIT © 2025 roclee2692
