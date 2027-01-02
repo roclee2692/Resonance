@@ -94,4 +94,4 @@ Scenario questions, wording, accessibility and translation improvements are welc
 
 ## License
 
-The repository [LICENSE](LICENSE) is MIT © 2025 contributor; the current app footer separately states “Non-commercial use only.” These statements are inconsistent; this document does not change the license or resolve their interpretation on behalf of the maintainer.
+The repository [LICENSE](LICENSE) is MIT © 2025 roclee2692; the current app footer separately states “Non-commercial use only.” These statements are inconsistent; this document does not change the license or resolve their interpretation on behalf of the maintainer.
