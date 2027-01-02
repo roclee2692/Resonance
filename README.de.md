@@ -94,4 +94,4 @@ Szenariofragen, bessere Formulierungen, Barrierefreiheit und Übersetzungen sind
 
 ## Lizenz
 
-Die [LICENSE-Datei](LICENSE) enthält MIT © 2025 roclee2692; die aktuelle App-Fußzeile nennt zusätzlich „Non-commercial use only“. Diese Aussagen sind nicht konsistent. Dieses Dokument ändert die Lizenz nicht und klärt die Auslegung nicht stellvertretend für den Maintainer.
+Die [LICENSE-Datei](LICENSE) enthält MIT © 2025 contributor; die aktuelle App-Fußzeile nennt zusätzlich „Non-commercial use only“. Diese Aussagen sind nicht konsistent. Dieses Dokument ändert die Lizenz nicht und klärt die Auslegung nicht stellvertretend für den Maintainer.
